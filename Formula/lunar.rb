@@ -2,8 +2,8 @@ class Lunar < Formula
   desc "Local board for managing work with coding agents"
   homepage "https://github.com/apogeedev/lunar"
   url "https://github.com/apogeedev/lunar.git",
-      revision: "ad9b942ecd8cd6fe547d536e40165a903bad7099"
-  version "2.2.2"
+      revision: "e7274c44dae261c1dea986b47775ccc8c30942ae"
+  version "2.2.3"
   license "MIT"
 
   depends_on "go" => :build
